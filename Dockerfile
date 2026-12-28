@@ -1,4 +1,4 @@
-FROM ubuntu:noble@sha256:d78ab76437b1afc5f01e223d6bf0172763f404bb166441328845adbef44518cb
+FROM ubuntu:noble@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
 
 LABEL org.opencontainers.image.title="mongodb" \
       org.opencontainers.image.description="Containerised MongoDB 8.0 server" \
